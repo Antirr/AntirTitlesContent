@@ -1,0 +1,24 @@
+{
+  "DisplayName": "Angler",
+  "Description": "A patient soul who has spent time fishing the waters of Orbis.",
+  "Rarity": "Common",
+  "TitleTags": ["Fishing", "Exploration"],
+  "ActiveEffects": [
+    {
+      "Type": "StatModifier",
+      "Stat": "Oxygen",
+      "CalculationType": "Additive",
+      "Amount": 5.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "ActivityCount",
+      "Activity": "FishCaught",
+      "Count": 10
+    }
+  ]
+}

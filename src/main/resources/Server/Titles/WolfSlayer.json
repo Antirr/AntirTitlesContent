@@ -1,0 +1,32 @@
+{
+  "DisplayName": "Wolf Slayer",
+  "Description": "Awarded to those who have hunted wolves relentlessly across the wilds.",
+  "Rarity": "Legendary",
+  "TitleTags": ["Wolf", "Combat"],
+  "ActiveEffects": [
+    {
+      "Type": "EntityEffect",
+      "EffectId": "HealthRegen_Buff_T1"
+    },
+    {
+      "Type": "StatModifier",
+      "Stat": "Health",
+      "CalculationType": "Additive",
+      "Amount": 5.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "WolfProgress",
+      "XpRequired": 500,
+      "PreviousTitleId": "WolfHunter",
+      "KillNpcTypes": ["Wolf_Black", "Wolf_White"],
+      "XpPerKill": 10,
+      "RemovePrevious": true
+    }
+  ]
+}

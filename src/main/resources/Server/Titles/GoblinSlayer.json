@@ -1,0 +1,24 @@
+{
+  "DisplayName": "Goblin Slayer",
+  "Description": "A relentless hunter feared throughout goblin encampments.",
+  "Rarity": "Rare",
+  "TitleTags": ["Goblin", "Combat"],
+  "ActiveEffects": [
+    {
+      "Type": "EntityEffect",
+      "EffectId": "HealthRegen_Buff_T1"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "GoblinProgress",
+      "XpRequired": 750,
+      "PreviousTitleId": "GoblinHunter",
+      "KillNpcTypes": ["Goblin_Soldier", "Goblin_Brute", "Goblin_Shaman"],
+      "XpPerKill": 5,
+      "RemovePrevious": true
+    }
+  ]
+}

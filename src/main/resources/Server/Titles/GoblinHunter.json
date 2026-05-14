@@ -1,0 +1,19 @@
+{
+  "DisplayName": "Goblin Hunter",
+  "Description": "A seasoned fighter who has cut down goblins by the dozens.",
+  "Rarity": "Uncommon",
+  "TitleTags": ["Goblin", "Combat"],
+  "ActiveEffects": [],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "GoblinProgress",
+      "XpRequired": 200,
+      "PreviousTitleId": "GoblinScout",
+      "KillNpcTypes": ["Goblin_Soldier", "Goblin_Brute", "Goblin_Shaman"],
+      "XpPerKill": 5,
+      "RemovePrevious": true
+    }
+  ]
+}

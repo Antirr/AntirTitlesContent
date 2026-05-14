@@ -1,0 +1,32 @@
+{
+  "DisplayName": "Saurian Conqueror",
+  "Description": "The saurians have met their match. A title borne by the mightiest of hunters.",
+  "Rarity": "Epic",
+  "TitleTags": ["Saurian", "Combat", "Mastery"],
+  "ActiveEffects": [
+    {
+      "Type": "EntityEffect",
+      "EffectId": "HealthRegen_Buff_T1"
+    },
+    {
+      "Type": "StatModifier",
+      "Stat": "Immunity",
+      "CalculationType": "Additive",
+      "Amount": 10.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "SaurianProgress",
+      "XpRequired": 2500,
+      "PreviousTitleId": "SaurianSlayer",
+      "KillNpcTypes": ["Saurian_Hunter", "Saurian_Warrior"],
+      "XpPerKill": 8,
+      "RemovePrevious": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "DisplayName": "Wolf Pack",
+  "RequiredTags": ["Wolf"],
+  "MinTaggedEquipped": 2,
+  "BonusEffects": [
+    {
+      "Type": "StatModifier",
+      "Stat": "Health",
+      "CalculationType": "Additive",
+      "Amount": 20.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "EffectScales": [
+    {
+      "TargetStat": "Health",
+      "Multiplier": 1.25,
+      "AffectsPassive": false
+    }
+  ]
+}

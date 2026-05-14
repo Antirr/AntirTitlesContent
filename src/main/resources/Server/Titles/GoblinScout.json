@@ -1,0 +1,15 @@
+{
+  "DisplayName": "Goblin Scout",
+  "Description": "You've had your first encounters with goblin-kind.",
+  "Rarity": "Common",
+  "TitleTags": ["Goblin", "Combat"],
+  "ActiveEffects": [],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "KillCount",
+      "NpcType": "Goblin_Soldier",
+      "Count": 10
+    }
+  ]
+}

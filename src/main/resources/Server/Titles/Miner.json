@@ -1,0 +1,28 @@
+{
+  "DisplayName": "Miner",
+  "Description": "A hardened worker of the deep, at home beneath the surface.",
+  "Rarity": "Uncommon",
+  "TitleTags": ["Mining", "Crafting"],
+  "ActiveEffects": [
+    {
+      "Type": "StatModifier",
+      "Stat": "Stamina",
+      "CalculationType": "Additive",
+      "Amount": 5.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "MiningProgress",
+      "XpRequired": 500,
+      "PreviousTitleId": "Quarryman",
+      "KillNpcTypes": [],
+      "XpPerKill": 0,
+      "RemovePrevious": true
+    }
+  ]
+}

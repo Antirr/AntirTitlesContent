@@ -1,0 +1,28 @@
+{
+  "DisplayName": "Master Angler",
+  "Description": "A legendary title for those who have mastered the art of fishing across Orbis.",
+  "Rarity": "Rare",
+  "TitleTags": ["Fishing", "Exploration", "Mastery"],
+  "ActiveEffects": [
+    {
+      "Type": "StatModifier",
+      "Stat": "Oxygen",
+      "CalculationType": "Additive",
+      "Amount": 20.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "FishingProgress",
+      "XpRequired": 1500,
+      "PreviousTitleId": "SeaAngler",
+      "KillNpcTypes": [],
+      "XpPerKill": 0,
+      "RemovePrevious": true
+    }
+  ]
+}

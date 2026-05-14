@@ -1,0 +1,32 @@
+{
+  "DisplayName": "Goblin Bane",
+  "Description": "Legends among goblin-kind, spoken of as a name that brings fear.",
+  "Rarity": "Epic",
+  "TitleTags": ["Goblin", "Combat"],
+  "ActiveEffects": [
+    {
+      "Type": "EntityEffect",
+      "EffectId": "HealthRegen_Buff_T1"
+    },
+    {
+      "Type": "StatModifier",
+      "Stat": "Health",
+      "CalculationType": "Additive",
+      "Amount": 5.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "GoblinProgress",
+      "XpRequired": 2000,
+      "PreviousTitleId": "GoblinSlayer",
+      "KillNpcTypes": ["Goblin_Soldier", "Goblin_Brute", "Goblin_Shaman"],
+      "XpPerKill": 5,
+      "RemovePrevious": true
+    }
+  ]
+}

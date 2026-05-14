@@ -1,0 +1,15 @@
+{
+  "DisplayName": "Quarryman",
+  "Description": "A miner who has broken their first stones in search of ore.",
+  "Rarity": "Common",
+  "TitleTags": ["Mining", "Crafting"],
+  "ActiveEffects": [],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "ActivityCount",
+      "Activity": "OreMined",
+      "Count": 25
+    }
+  ]
+}

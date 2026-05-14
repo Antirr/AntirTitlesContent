@@ -1,0 +1,32 @@
+{
+  "DisplayName": "Bog Bane",
+  "Description": "The boggarts' worst nightmare, a warrior who has cleansed countless bogs.",
+  "Rarity": "Epic",
+  "TitleTags": ["Boggart", "Combat", "Mastery"],
+  "ActiveEffects": [
+    {
+      "Type": "EntityEffect",
+      "EffectId": "HealthRegen_Buff_T1"
+    },
+    {
+      "Type": "StatModifier",
+      "Stat": "Immunity",
+      "CalculationType": "Additive",
+      "Amount": 5.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "BogProgress",
+      "XpRequired": 2000,
+      "PreviousTitleId": "BogStalker",
+      "KillNpcTypes": ["Boggart"],
+      "XpPerKill": 5,
+      "RemovePrevious": true
+    }
+  ]
+}

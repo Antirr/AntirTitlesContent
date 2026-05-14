@@ -1,0 +1,15 @@
+{
+  "DisplayName": "Saurian Hunter",
+  "Description": "One who has faced the ancient saurians and prevailed.",
+  "Rarity": "Uncommon",
+  "TitleTags": ["Saurian", "Combat"],
+  "ActiveEffects": [],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "KillCount",
+      "NpcType": "Saurian_Hunter",
+      "Count": 15
+    }
+  ]
+}

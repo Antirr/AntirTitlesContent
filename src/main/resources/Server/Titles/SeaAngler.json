@@ -1,0 +1,28 @@
+{
+  "DisplayName": "Sea Angler",
+  "Description": "Comfortable in deep waters, an experienced fisher of the open seas.",
+  "Rarity": "Uncommon",
+  "TitleTags": ["Fishing", "Exploration"],
+  "ActiveEffects": [
+    {
+      "Type": "StatModifier",
+      "Stat": "Oxygen",
+      "CalculationType": "Additive",
+      "Amount": 10.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "FishingProgress",
+      "XpRequired": 200,
+      "PreviousTitleId": "Angler",
+      "KillNpcTypes": [],
+      "XpPerKill": 0,
+      "RemovePrevious": true
+    }
+  ]
+}

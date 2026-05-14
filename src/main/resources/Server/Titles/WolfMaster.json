@@ -1,0 +1,32 @@
+{
+  "DisplayName": "Wolf Master",
+  "Description": "A legendary title for those who have mastered every aspect of the wolf.",
+  "Rarity": "Legendary",
+  "TitleTags": ["Wolf", "Combat", "Mastery"],
+  "ActiveEffects": [
+    {
+      "Type": "EntityEffect",
+      "EffectId": "HealthRegen_Buff_T1"
+    },
+    {
+      "Type": "StatModifier",
+      "Stat": "Health",
+      "CalculationType": "Additive",
+      "Amount": 10.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "WolfProgress",
+      "XpRequired": 2000,
+      "PreviousTitleId": "WolfSlayer",
+      "KillNpcTypes": ["Wolf_Black", "Wolf_White"],
+      "XpPerKill": 10,
+      "RemovePrevious": true
+    }
+  ]
+}

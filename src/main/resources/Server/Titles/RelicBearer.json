@@ -1,0 +1,15 @@
+{
+  "DisplayName": "Relic Bearer",
+  "Description": "A keeper of forgotten history, custodian of artifacts that predate Orbis itself.",
+  "Rarity": "Legendary",
+  "TitleTags": ["Exploration", "Lore", "Mastery"],
+  "ActiveEffects": [],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "ObtainItem",
+      "ItemId": "Ancient_Relic",
+      "Count": 10
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "DisplayName": "Bog Watcher",
+  "Description": "You've ventured into boggart territory and come back to tell the tale.",
+  "Rarity": "Common",
+  "TitleTags": ["Boggart", "Combat"],
+  "ActiveEffects": [],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "KillCount",
+      "NpcType": "Boggart",
+      "Count": 5
+    }
+  ]
+}

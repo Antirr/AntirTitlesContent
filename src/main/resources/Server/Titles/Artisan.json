@@ -1,0 +1,15 @@
+{
+  "DisplayName": "Artisan",
+  "Description": "A skilled craftsperson whose hands have shaped a hundred different creations.",
+  "Rarity": "Uncommon",
+  "TitleTags": ["Crafting"],
+  "ActiveEffects": [],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "ActivityCount",
+      "Activity": "ItemCrafted",
+      "Count": 100
+    }
+  ]
+}

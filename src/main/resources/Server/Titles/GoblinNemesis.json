@@ -1,0 +1,32 @@
+{
+  "DisplayName": "Goblin Nemesis",
+  "Description": "A living nightmare to every goblin on Orbis.",
+  "Rarity": "Legendary",
+  "TitleTags": ["Goblin", "Combat", "Mastery"],
+  "ActiveEffects": [
+    {
+      "Type": "EntityEffect",
+      "EffectId": "HealthRegen_Buff_T1"
+    },
+    {
+      "Type": "StatModifier",
+      "Stat": "Health",
+      "CalculationType": "Additive",
+      "Amount": 10.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "GoblinProgress",
+      "XpRequired": 5000,
+      "PreviousTitleId": "GoblinBane",
+      "KillNpcTypes": ["Goblin_Soldier", "Goblin_Brute", "Goblin_Shaman"],
+      "XpPerKill": 5,
+      "RemovePrevious": true
+    }
+  ]
+}

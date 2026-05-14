@@ -1,0 +1,28 @@
+{
+  "DisplayName": "Master Miner",
+  "Description": "A living legend of the underground, who has stripped mountains bare.",
+  "Rarity": "Rare",
+  "TitleTags": ["Mining", "Crafting", "Mastery"],
+  "ActiveEffects": [
+    {
+      "Type": "StatModifier",
+      "Stat": "Stamina",
+      "CalculationType": "Additive",
+      "Amount": 10.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "MiningProgress",
+      "XpRequired": 2500,
+      "PreviousTitleId": "Miner",
+      "KillNpcTypes": [],
+      "XpPerKill": 0,
+      "RemovePrevious": true
+    }
+  ]
+}

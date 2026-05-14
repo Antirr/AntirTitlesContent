@@ -1,0 +1,20 @@
+{
+  "Group": "me.antir",
+  "Name": "AntirTitlesContent",
+  "Version": "0.1",
+  "Description": "Default title content pack for AntirTitles",
+  "Authors": [
+    {
+      "Name": "Antir"
+    }
+  ],
+  "Website": "",
+  "ServerVersion": "<0.6.0",
+  "Dependencies": {
+    "AntirTitles": "0.1"
+  },
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "me.antir.content.titles.TitlesContentModule",
+  "IncludesAssetPack": true
+}

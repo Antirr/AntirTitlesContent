@@ -1,0 +1,24 @@
+{
+  "DisplayName": "Explorer",
+  "Description": "Wanderer and discoverer, never content to stay in one place.",
+  "Rarity": "Uncommon",
+  "TitleTags": ["Exploration"],
+  "ActiveEffects": [
+    {
+      "Type": "StatModifier",
+      "Stat": "Stamina",
+      "CalculationType": "Additive",
+      "Amount": 5.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "ActivityCount",
+      "Activity": "ZoneDiscovered",
+      "Count": 5
+    }
+  ]
+}

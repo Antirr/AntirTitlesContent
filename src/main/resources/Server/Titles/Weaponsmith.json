@@ -1,0 +1,24 @@
+{
+  "DisplayName": "Weaponsmith",
+  "Description": "A master of the forge, who has crafted many blades and bows for adventurers.",
+  "Rarity": "Rare",
+  "TitleTags": ["Crafting", "Combat"],
+  "ActiveEffects": [
+    {
+      "Type": "StatModifier",
+      "Stat": "Stamina",
+      "CalculationType": "Additive",
+      "Amount": 5.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "ActivityCount",
+      "Activity": "WeaponCrafted",
+      "Count": 50
+    }
+  ]
+}

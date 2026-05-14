@@ -1,0 +1,24 @@
+{
+  "DisplayName": "Dragon Touched",
+  "Description": "One who has handled the scale of a dragon and lived to keep it.",
+  "Rarity": "Epic",
+  "TitleTags": ["Dragon", "Combat", "Rare"],
+  "ActiveEffects": [
+    {
+      "Type": "StatModifier",
+      "Stat": "Immunity",
+      "CalculationType": "Additive",
+      "Amount": 10.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "ObtainItem",
+      "ItemId": "Dragon_Scale",
+      "Count": 1
+    }
+  ]
+}

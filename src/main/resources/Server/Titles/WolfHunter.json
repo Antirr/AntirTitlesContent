@@ -1,0 +1,20 @@
+{
+  "DisplayName": "Wolf Hunter",
+  "Description": "A seasoned hunter who has tracked wolves across the wilderness.",
+  "Rarity": "Epic",
+  "TitleTags": ["Wolf", "Combat"],
+  "ActiveEffects": [
+    {
+      "Type": "EntityEffect",
+      "EffectId": "HealthRegen_Buff_T1"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "KillCount",
+      "NpcType": "Wolf_Black",
+      "Count": 25
+    }
+  ]
+}

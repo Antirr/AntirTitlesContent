@@ -1,0 +1,24 @@
+{
+  "DisplayName": "Bog Stalker",
+  "Description": "A hunter of the marshes, adapted to the murk and mire.",
+  "Rarity": "Rare",
+  "TitleTags": ["Boggart", "Combat"],
+  "ActiveEffects": [
+    {
+      "Type": "EntityEffect",
+      "EffectId": "HealthRegen_Buff_T1"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "BogProgress",
+      "XpRequired": 500,
+      "PreviousTitleId": "BogWatcher",
+      "KillNpcTypes": ["Boggart"],
+      "XpPerKill": 5,
+      "RemovePrevious": true
+    }
+  ]
+}

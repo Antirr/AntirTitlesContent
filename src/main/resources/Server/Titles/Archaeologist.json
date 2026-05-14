@@ -1,0 +1,15 @@
+{
+  "DisplayName": "Archaeologist",
+  "Description": "A seeker of ancient things, who has unearthed a relic of the old world.",
+  "Rarity": "Rare",
+  "TitleTags": ["Exploration", "Lore"],
+  "ActiveEffects": [],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "ObtainItem",
+      "ItemId": "Ancient_Relic",
+      "Count": 1
+    }
+  ]
+}

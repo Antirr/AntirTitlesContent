@@ -1,0 +1,32 @@
+{
+  "DisplayName": "Saurian Slayer",
+  "Description": "A battle-hardened warrior who has taken down many of the ancient reptiles.",
+  "Rarity": "Rare",
+  "TitleTags": ["Saurian", "Combat"],
+  "ActiveEffects": [
+    {
+      "Type": "EntityEffect",
+      "EffectId": "HealthRegen_Buff_T1"
+    },
+    {
+      "Type": "StatModifier",
+      "Stat": "Immunity",
+      "CalculationType": "Additive",
+      "Amount": 5.0,
+      "Target": "Max",
+      "PostApply": "SmartFill"
+    }
+  ],
+  "PassiveEffects": [],
+  "Requirements": [
+    {
+      "Type": "TierProgress",
+      "ProgressKey": "SaurianProgress",
+      "XpRequired": 600,
+      "PreviousTitleId": "SaurianHunter",
+      "KillNpcTypes": ["Saurian_Hunter", "Saurian_Warrior"],
+      "XpPerKill": 8,
+      "RemovePrevious": true
+    }
+  ]
+}
