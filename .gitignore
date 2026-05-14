@@ -25,4 +25,3 @@ out/
 
 ### Local machine config ###
 gradle.properties
-.claude/
